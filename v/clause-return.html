@@ -279,16 +279,16 @@ footer{margin-top:4rem;padding-top:1.3rem;border-top:1px solid var(--line);color
   <div class="lede"><h1>ClauseReturn</h1><p>Clause Return: Interrupt a queued spoken message to correct one detail.</p>
     <div class="badges">
       <span class="badge ok">Shipped</span>
-      <span class="badge">Built in 1h 35m</span>
-      <span class="badge">17h 43m total across 6 runs</span>
-      <span class="badge">2026-11-29</span>
+      <span class="badge">Built in 1h 58m</span>
+      <span class="badge">19h 41m total across 7 runs</span>
+      <span class="badge">2026-11-30</span>
       <span class="badge">101,310 tokens · $0.13 api-equiv</span>
       <span class="badge">Not yet monetized</span>
     </div>
   </div>
   <div class="split" style="margin-top:2rem">
     <div><div class="shot"><img src="../shots/clause-return.png" alt="ClauseReturn running">
-       <div class="cap">The app running on macOS — captured from the packaged build.</div></div><a class="dl" href="https://github.com/kdylan1010-alt/venture-studio-portfolio/releases/download/clause-return/ClauseReturn.dmg">Download ClauseReturn.dmg <small>1813 KB</small></a>
+       <div class="cap">The app running on macOS — captured from the packaged build.</div></div><a class="dl" href="https://github.com/kdylan1010-alt/venture-studio-portfolio/releases/download/clause-return/ClauseReturn.dmg">Download ClauseReturn.dmg <small>1818 KB</small></a>
        </div>
     <div><div class="chart">
     <h2 class="chart-title">Selection benchmarks</h2>
@@ -327,94 +327,119 @@ footer{margin-top:4rem;padding-top:1.3rem;border-top:1px solid var(--line);color
   </div></div>
   </div>
   <section><h2 class="section-title">The opportunity</h2><pre class="note">Clause Return: Interrupt a queued spoken message to correct one detail. Its remaining dependent clauses update, then speech resumes without repeating the words your listener already heard.</pre></section>
-  <section><h2 class="section-title">Objective for this build</h2><pre class="note">Finish Clause Return in place for nonspeaking adults using Mac keyboards for prepared everyday messages. Make accessible phrase editing, explicit dependency updates, interruption, correction and speech resumption reliable. Complete persistence, useful error recovery, keyboard and VoiceOver access, and a feedback button that previews user-controlled feedback without automatically sending anything. Preserve the existing thesis and scope; deliver ClauseReturn.app inside ClauseReturn.dmg using swiftc and Apple frameworks for macOS 12.</pre></section>
+  <section><h2 class="section-title">Objective for this build</h2><pre class="note">Finish the existing native macOS keyboard-accessible speech app for nonspeaking adults using prepared everyday messages. Preserve explicit phrase dependencies, interruption and correction review, listener reconciliation of uncertain spoken boundaries, persistent user-authored messages and voice settings. Day seven adds no features: fix confirmed defects, tidy existing presentation, write the final product review and campaign lessons, and verify ClauseReturn.app inside ClauseReturn.dmg. This approval step performed read-only inspection, not building or packaging.</pre></section>
   <section><h2 class="section-title">Market and user research</h2><pre class="note">## 1. MARKET SIZE
 
-**Clause Return is a specialist AAC utility, not a general text-to-speech product.** Plausible buyers are nonspeaking adults who use Mac keyboards, prepare multi-clause messages, and frequently need to correct speech already underway. Users may pay themselves; employers or assistive-technology services could sometimes fund access.
+**Potential buyer:** A nonspeaking adult who uses a Mac for live, text-based communication and frequently needs to correct prepared, multi-clause speech.
 
-There is no checked population count for that intersection. The following is a **scenario model, not measured market size**:
+**Illustrative US-only bottom-up model—not measured demand. Every input and result below is an ESTIMATE:**
 
-/ Bottom-up filter / Planning assumption /
-/---/---:/
-/ Adult keyboard-based AAC users reachable in supported-language markets / **ESTIMATE: 100,000–500,000** /
-/ Primarily using a suitable Mac for communication / **ESTIMATE: 5%** /
-/ Frequently needing this particular correction workflow / **ESTIMATE: 10–20%** /
-/ Willing to adopt and pay rather than use existing tools / **ESTIMATE: 10–25%** /
+/ Filter / Assumption / Remaining people /
+/---/---:/---:/
+/ Adult population / 260 million / 260 million /
+/ Persistent speech limitations making AAC relevant / 0.3% / 780,000 /
+/ Uses accessible text composition for communication / 30% / 234,000 /
+/ Uses a Mac in relevant conversations / 10% / 23,400 /
+/ Frequently benefits from queued-clause correction / 15% / 3,510 /
 
-Arithmetic:
+Arithmetic: **260 million × 0.003 × 0.30 × 0.10 × 0.15 = 3,510 potentially suitable users, ESTIMATE.**
 
-- Low: **ESTIMATE:** 100,000 × 5% × 10% × 10% = **50 potential buyers**.
-- High: **ESTIMATE:** 500,000 × 5% × 20% × 25% = **1,250 potential buyers**.
+These assumptions are deliberately explicit, not prevalence findings. Mac conversational use and frequent repair need are especially uncertain.
 
-These assumptions could be substantially wrong, especially the starting population and Mac share. This is a sensitivity exercise, not a defensible TAM claim.
+At **10–30% cumulative adoption, ESTIMATE**, this yields **351–1,053 purchasers, ESTIMATE**. At a proposed **$39 one-time price, ESTIMATE**, gross receipts would be **$13,689–$41,067, ESTIMATE**, before fees, acquisition, maintenance and support—not annual recurring revenue.
 
-At a proposed **US$49** price, that represents **ESTIMATE: US$2,450–61,250 in cumulative gross license sales**, not annual recurring revenue. Reaching those buyers would take time and has unmeasured acquisition costs.
+This suggests a possible specialist utility, not an established venture-scale market.
 
 ## 2. USER RESEARCH
 
-The supplied evidence does **not** contain direct interviews validating this workflow. These segments and behaviors are hypotheses.
+These are **segment hypotheses**, not completed interviews. Current expenditure is unknown; no validated customer spending data was supplied.
 
-/ Segment / Current workaround / What they already pay / Likely discovery / Reasons to refuse /
-/---/---/---/---/---/
-/ Nonspeaking adults using Macs for work, study, or appointments / Stop speech, edit and restart; speak shor</pre></section>
-  <section><h2 class="section-title">What was built</h2><pre class="note">## Result: compiled and packaged; acceptance incomplete
+/ Segment / Current workaround and spending / Discovery route / Reason to refuse /
+/---/---/---/---/
+/ Mac-based professionals and students using typed AAC / Stop, edit and repeat; use meeting chat. Existing software spending unknown; retaining available tools costs nothing extra. / Disability services, workplace accessibility teams, AAC peer recommendations / Cha</pre></section>
+  <section><h2 class="section-title">What was built</h2><pre class="note">## Files created or refreshed
 
-Implemented offline feedback preview/copy-link, removed unavailable update controls and duplicate menu entries, improved feedback scrolling and display fitting. No feedback sent or browser opened.
+- /Users/a1111/ai-venture-studio/apps/ventures/clause-return/REVIEW.md
+- /Users/a1111/ai-venture-studio/apps/ventures/clause-return/LESSONS.md
+- /Users/a1111/ai-venture-studio/apps/ventures/clause-return/RELEASE_NOTES.md
+- /Users/a1111/ai-venture-studio/apps/ventures/clause-return/DAY7_BUILD_NOTES.md
+- /Users/a1111/ai-venture-studio/apps/ventures/clause-return/CHANGELOG.md
+- /Users/a1111/ai-venture-studio/apps/ventures/clause-return/ClauseReturn
+- /Users/a1111/ai-venture-studio/apps/ventures/clause-return/ClauseReturnTests
+- /Users/a1111/ai-venture-studio/apps/ventures/clause-return/ClauseReturn.app/Contents/MacOS/ClauseReturn
+- /Users/a1111/ai-venture-studio/apps/ventures/clause-return/ClauseReturn.dmg
 
-### Created or updated files
-- `/Users/a1111/ai-venture-studio/apps/ventures/clause-return/Sources/Feedback.swift`
-- `/Users/a1111/ai-venture-studio/apps/ventures/clause-return/Sources/App.swift`
-- `/Users/a1111/ai-venture-studio/apps/ventures/clause-return/Sources/Tests.swift`
-- `/Users/a1111/ai-venture-studio/apps/ventures/clause-return/Sources/FirstRun.swift` — rewritten without observed functional changes
-- `/Users/a1111/ai-venture-studio/apps/ventures/clause-return/CHANGELOG.md`
-- `/Users/a1111/ai-venture-studio/apps/ventures/clause-return/DAY6_BUILD_NOTES.md`
-- `/Users/a1111/ai-venture-studio/apps/ventures/clause-return/ClauseReturn`
-- `/Users/a1111/ai-venture-studio/apps/ventures/clause-return/ClauseReturnTests`
-- `/Users/a1111/ai-venture-studio/apps/ventures/clause-return/ClauseReturn.app/Contents/MacOS/ClauseReturn`
-- `/Users/a1111/ai-venture-studio/apps/ventures/clause-return/ClauseReturn.dmg`
+Installer staging, extracted app copies and partial delegated backup files remain under `/Users/a1111/ai-venture-studio/apps/ventures/clause-return/.VerificationTemporary/Day7*`; details are recorded in DAY7_BUILD_NOTES.md. No source behavior changed.
 
-### Compiler verification
-`</pre></section>
+## Fresh compilation
+
+```text
+swiftc -O -target x86_64-apple-macosx12.0 Sources/ClauseReturn.swift Sources/Model.swift Sources/SpeechState.swift Sources/SpeechAdapter.swift Sources/Tests.swift Sources/F</pre></section>
   <section><h2 class="section-title">Verification</h2><pre class="note">FAIL
 
-Artifacts exist and sources compile, but required regression execution and packaged launch are blocked. Locked acceptance is not established.
+Artifacts exist and sources compile. Locked acceptance remains incomplete: fresh tests cannot execute, packaged runtime checks are BLOCKED, and the original benchmark line is unavailable. No source changes made.
 
-1. **Root DMG — present.**  
-   `venture_workspace_list {}` returned:
-   ```text
-   .DS_Store, .SwiftModuleCache/, .VerificationTemporary/,
-   .bounded-correction-tmp/, BACKEND_DAY3.md, BACKEND_DAY4.md,
-   BACKEND_DAY5.md, BACKEND_DAY6.md, BACKEND_HARDENING.md,
-   BENCHMARK_BLOCKER_RECHECK_2026-11-25.md,
-   BOUNDED_CORRECTION_REPAIR_2026-11-26.md,
-   BOUNDED_REPAIR_2026-11-25.md, BOUNDED_REPAIR_2026-11-26.md,
-   BOUNDED_REPAIR_2026-11-27.md, CHANGELOG.md,
-   CORRECTION_BOUNDARY_REPAIR_2026-11-25.md,
-   ClauseReturn, ClauseReturn-launch.png, ClauseReturn.app/,
-   ClauseReturn.dmg, ClauseReturnRepairTests, ClauseReturnTests,
-   DAY2_BUILD_NOTES.md, DAY3_BUILD_NOTES.md, DAY4_BUILD_NOTES.md,
-   DAY5_BUILD_NOTES.md, DAY6_BUILD_NOTES.md,
-   FRONTEND_DAY5_RECHECK.md, FRONTEND_DAY6_RECHECK.md,
-   FRONTEND_POLISH.md, README.md, REPAIR_REPORT.md,
-   RESEARCH_SOURCES.md, RepairArtifactsBefore5480636914f05518/,
-   Sources/, Tests/, VerificationMount/, promo/
-   ```
-   `hdiutil verify ClauseReturn.dmg` exited 0:
-   ```text
-   verified   CRC32 $DC96</pre></section>
+## 1. Root DMG
+
+`venture_workspace_list {}` returned:
+```text
+.DS_Store
+.SwiftModuleCache/
+.VerificationTemporary/
+.bounded-correction-tmp/
+BACKEND_DAY3.md
+BACKEND_DAY4.md
+BACKEND_DAY5.md
+BACKEND_DAY6.md
+BACKEND_DAY7.md
+BACKEND_HARDENING.md
+BENCHMARK_BLOCKER_RECHECK_2026-11-25.md
+BOUNDED_CORRECTION_REPAIR_2026-11-26.md
+BOUNDED_REPAIR_2026-11-25.md
+BOUNDED_REPAIR_2026-11-26.md
+BOUNDED_REPAIR_2026-11-27.md
+CHANGELOG.md
+CORRECTION_BOUNDARY_REPAIR_2026-11-25.md
+ClauseReturn
+ClauseReturn-launch.png
+ClauseReturn.app/
+ClauseReturn.dmg
+ClauseReturnRepairTests
+ClauseReturnTests
+DAY2_BUILD_NOTES.md
+DAY3_BUILD_NOTES.md
+DAY4_BUILD_NOTES.md
+DAY5_BUILD_NOTES.md
+DAY6_BUILD_NOTES.md
+DAY7_BUILD_NOTES.md
+FRONTEND_DAY5_RECHECK.md
+FRONTEND_DAY6_RECHECK.md
+FRONTEND_DAY7_RECHECK.md
+FRONTEND_POLISH.md
+LESSONS.md
+PERSISTENCE_REPAIR_2026-11-30.md
+README.md
+RELEASE_NOTES.md
+REPAIR_REPORT.md
+RESEARCH_SOURCES.md
+REVIEW.md
+RepairArtifactsBefore5480636914f05518/
+Sources/
+Tests/
+VerificationMount/</pre></section>
   <section><h2 class="section-title">Independent review</h2><pre class="note">{
   &quot;decision&quot;: &quot;PASS&quot;,
-  &quot;scope_id&quot;: &quot;clause-return/113ac2444058315c&quot;,
-  &quot;basis&quot;: &quot;Substantive implementation matches the locked mechanic on inspection. No blocking source defect found. PASS reflects source and packaging verification, not completed runtime acceptance or commercial validation.&quot;,
-  &quot;verification&quot;: [
-    &quot;DMG PRESENT: my venture_workspace_list root output explicitly included ClauseReturn.dmg.&quot;,
-    &quot;Independent hdiutil verify exited 0: checksum VALID, CRC32 $DC961696.&quot;,
-    &quot;Independent read-only mount contained ClauseReturn.app and Contents/MacOS/ClauseReturn. Mounted Info.plist specifies the matching executable, APPL bundle type and macOS 12 minimum. Detachment succeeded.&quot;,
-    &quot;Independent swiftc -typecheck for all application sources targeting x86_64 macOS 12 exited 0 without diagnostics. BACKEND_DAY6.md documents successful compilation, executable copying and packaging for the matching image checksum.&quot;
-  ],
+  &quot;scope_id&quot;: &quot;clause-return/bdad3eba581666bf&quot;,
+  &quot;verification&quot;: {
+    &quot;installer&quot;: &quot;DMG PRESENT: independent venture_workspace_list returned ClauseReturn.dmg. Fresh hdiutil verify exited 0, checksum VALID, CRC32 $BFB58068.&quot;,
+    &quot;bundle&quot;: &quot;Read-only mount confirmed an executable 832296-byte ClauseReturn binary and well-formed APPL Info.plist targeting macOS 12. Detachment succeeded.&quot;,
+    &quot;build&quot;: &quot;Fresh app and test-runner swiftc builds both exited 0 with empty stdout/stderr. Tests were compiled, not executed.&quot;,
+    &quot;depth&quot;: &quot;SUBSTANTIVE: explicit transitive dependencies, interruption, UUID/revision callback rejection, repeated correction review and listener reconciliation are implemented.&quot;,
+    &quot;persistence&quot;: &quot;Inspected repair correctly recognizes Cocoa 4 wrapping POSIX ENOENT without suppressing unrelated storage failures. Regression fixtures exist; runtime resolution is not claimed.&quot;,
+    &quot;quit&quot;: &quot;Regular activation policy. Cmd-Q targets NSApp.terminate; termination implements final-save and failure-resolution paths.&quot;
+  },
   &quot;assessment&quot;: {
-    &quot;product_value&quot;: &quot;Explicit dependency updates and reviewed continuation address a concrete prepared-speech problem. Value depends on whether setup and reconciliation are easier than manually correcting speech.&quot;,
-    &quot;willingness_to_pay&quot;:</pre></section>
+    &quot;product_value&quot;: &quot;Coherent specialist speech-repair workflow; manual dependencies and listener reconciliation</pre></section>
   <section><h2 class="section-title">What the studio learned</h2><pre class="note">MODIFY</pre></section>
   </main>
 <footer>Built unattended by the AI Venture Studio — an opportunity is scanned, scored,
