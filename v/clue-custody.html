@@ -279,15 +279,15 @@ footer{margin-top:4rem;padding-top:1.3rem;border-top:1px solid var(--line);color
   <div class="lede"><h1>ClueCustody</h1><p>Clue Custody: a native Mac mystery-construction game for parents sharing twenty-minute storytelling sessions with mystery-loving children aged…</p>
     <div class="badges">
       <span class="badge ok">Shipped</span>
-      <span class="badge">Built in 3h 19m</span>
-      
-      <span class="badge">2026-12-01</span>
-      <span class="badge">127,735 tokens · $0.16 api-equiv</span>
+      <span class="badge">Built in 5h 14m</span>
+      <span class="badge">8h 33m total across 2 runs</span>
+      <span class="badge">2026-12-02</span>
+      <span class="badge">243,178 tokens · $0.32 api-equiv</span>
       <span class="badge">Not yet monetized</span>
     </div>
   </div>
   <div class="split" style="margin-top:2rem">
-    <div><div class="shot"><div class="cap">No screenshot captured for this venture.</div></div><a class="dl" href="https://github.com/kdylan1010-alt/venture-studio-portfolio/releases/download/clue-custody/ClueCustody.dmg">Download ClueCustody.dmg <small>1345 KB</small></a>
+    <div><div class="shot"><div class="cap">No screenshot captured for this venture.</div></div><a class="dl" href="https://github.com/kdylan1010-alt/venture-studio-portfolio/releases/download/clue-custody/ClueCustody.dmg">Download ClueCustody.dmg <small>1719 KB</small></a>
        </div>
     <div><div class="chart">
     <h2 class="chart-title">Selection benchmarks</h2>
@@ -326,99 +326,102 @@ footer{margin-top:4rem;padding-top:1.3rem;border-top:1px solid var(--line);color
   </div></div>
   </div>
   <section><h2 class="section-title">The opportunity</h2><pre class="note">Clue Custody: a native Mac mystery-construction game for parents sharing twenty-minute storytelling sessions with mystery-loving children aged 8–12. Children arrange suspects, objects, events and clues; rival suspects demonstrate innocent histories until the evidence truly singles out one culprit. It turns 'because I said so' mysteries into satisfying, explainable detective stories that families can create and play together.</pre></section>
-  <section><h2 class="section-title">Objective for this build</h2><pre class="note">Build ClueCustody.app, packaged inside ClueCustody.dmg, using swiftc alone and Apple system frameworks on macOS 12. Deliver a finished AppKit/SpriteKit graphical game, not a solver console. First launch opens an immediately playable three-suspect mystery and a guided path into creating an original case. A persistent case library holds the family's own authored mysteries. The editor supports suspects, objects, locations, events, explicit clue predicates, undo/redo, autosave and understandable invalid-state feedback. A deterministic finite event-graph engine enumerates every legal history within the declared bounded rules, groups results by possible culprit, distinguishes contradiction from ambiguity, and presents a concrete innocent counterexample as a step-through animated timeline. The child chooses how to revise the case; no opaque automatic solution writing. Include several original scenarios, replayable construction challenges, local two-person solve mode, progress, cancellation, and recovery after interruption. Keep search state and timing independently testable in plain Swift, prune safely, and never label an interrupted or truncated search exhaustive. Use code-drawn original artwork, native typography, semantic colors, clear empty/error states and accessible keyboard controls. Load macos-app-design guidance if available before interface implementation; its absence must be reported rather than invented. Support resizable Retina layouts, every connected display and display changes, safe areas, light/dark modes, Spaces and full-screen use. Respect Reduce Motion, low-power/battery state and visibility when animating. Use a normal foreground application with working Quit, Cmd-Q, Edit and Window menus, window restoration and Finder reopen behavior. Scope the seven-day product around the small complete vocabulary rather than unrestricted prose or external AI.</pre></section>
+  <section><h2 class="section-title">Objective for this build</h2><pre class="note">Continue Clue Custody in place for campaign day 2: SOCIAL UPLOADS. Preserve its native AppKit/SpriteKit mystery editor, finite event graphs, exhaustive alternative-history search, animated counterexamples and persistent family-authored cases. Make the real experience immediately understandable and showable: demonstrate an ambiguous accusation, replay a valid innocent history, revise a clue and reach a uniquely solvable case. Prepare truthful promotional copy, a capture sequence and a voice-free visual progress-film brief for the studio's later rendering jobs. Replace the generic utility description with the existing product thesis. Preserve macOS 12 compatibility, swiftc-only builds, accessible graphical controls, display adaptability, reduced-motion and power-aware animation, and reliable Quit behavior. The eventual verified deliverable remains ClueCustody.app inside ClueCustody.dmg.</pre></section>
   <section><h2 class="section-title">Market and user research</h2><pre class="note"># Clue Custody — Commercial Assessment
 
-**Evidence basis:** Read `RESEARCH_SOURCES.md`, including its Mac App Store table collected November 30, 2026. Storefront observations below come from that file, not independent verification. Other market claims are inference; numerical assumptions are explicitly labeled **ESTIMATE**. No web access was used.
+**Evidence:** Read `RESEARCH_SOURCES.md`. Its App Store table provides measured supply, not evidence of customer demand. No web verification or buyer interviews were performed. Unless attributed to that table, claims below are hypotheses or inference.
 
 ## 1. MARKET SIZE
 
-**Buyer:** A parent with a compatible shared Mac, a mystery-loving child aged 8–12, and time for collaborative creation. Children enjoying detective games alone are not automatically buyers of an authoring game.
+Plausible buyers are Mac-owning households with children aged 8–12 who enjoy **creating**, not merely solving, mysteries.
 
-Illustrative US household funnel—not a demographic measurement:
+Illustrative US-only bottom-up model—not a demographic measurement:
 
-/ Filter / Assumption / Result /
-/---/---:/---:/
-/ Households containing a child aged 8–12 / **ESTIMATE:** 15 million / **ESTIMATE:** 15 million /
-/ Suitable Mac accessible for family play / **ESTIMATE:** 25% / **ESTIMATE:** 3.75 million /
-/ Interested in collaborative mystery construction / **ESTIMATE:** 15% / **ESTIMATE:** 562,500 /
-/ Willing to buy another dedicated activity / **ESTIMATE:** 40% / **ESTIMATE:** 225,000 /
+/ Filter / Assumption and arithmetic /
+/---/---/
+/ Households with an eligible child / **ESTIMATE:** 8 million /
+/ Mac available for shared play / **ESTIMATE:** 25% → 2 million /
+/ Interested in family mystery construction / **ESTIMATE:** 8% → 160,000 /
+/ Willing to buy / **ESTIMATE:** 20% → 32,000 purchasing households /
+/ Gross revenue across that pool / **ESTIMATE:** 32,000 × $24 = $768,000 /
 
-Arithmetic: **ESTIMATE:** 15,000,000 × 25% × 15% × 40% = **225,000 potentially buying households**.
+Count households once, not children or devices. This is a conditional addressable pool—not annual revenue. The authoring-interest assumption is particularly uncertain.
 
-At an **ESTIMATE proposed price of $14.99**, that represents approximately **ESTIMATE: $3.37 million in one-time gross category spending**, not annual revenue or obtainable sales. The interest and willingness-to-pay filters are especially speculative.
-
-An initial indie outcome might be **ESTIMATE: 1,000–5,000 purchases**, producing **ESTIMATE: $14,990–$74,950 gross** before commissions, refunds, tax, acquisition and development costs. There is no evidence yet supporting that conversion.
+A reachable first-year scenario is much smaller: **ESTIMATE:** 10,000 qualified household visits × 3% conversion = 300 purchases; at **ESTIMATE $24**, that means **ESTIMATE $7,200 gross**, before fees, refunds, marketing and support. Neither traffic nor conversion is established.
 
 ## 2. USER RESEARCH
 
-These are **segment hypotheses, not completed interviews**. Existing spending is unknown; amounts below are i</pre></section>
-  <section><h2 class="section-title">What was built</h2><pre class="note">1. Files created: none.
+These are proposed segments, **not observed customer findings**. Actual spending is unknown; ranges are estimates.
 
-2. Swift compilation: not run. The audited workspace tool host timed out during every call, so no source listing was available and no truthful `swiftc` command could be constructed. Tool result: `timed out negotiating with the code-mode host`.
+/ Segment / Current workaround and spending / Likely discovery / Reason to refuse /
+/---/---/---/---/
+/ Parent seeking a short creative activity / Paper clues, scavenger hunts, printable kits. **ESTIMATE:** $0–$30 per activity / Searches for family mystery activities; parent recommendations / Preparation co</pre></section>
+  <section><h2 class="section-title">What was built</h2><pre class="note">1. Files created or rebuilt:
 
-3. DMG: `/Users/a1111/ai-venture-studio/apps/ventures/clue-custody/ClueCustody.dmg` was not created. `hdiutil` was not run.
+- `/Users/a1111/ai-venture-studio/apps/ventures/clue-custody/CHANGELOG.md`
+- `/Users/a1111/ai-venture-studio/apps/ventures/clue-custody/ClueCustody`
+- `/Users/a1111/ai-venture-studio/apps/ventures/clue-custody/ClueCustody.app/Contents/MacOS/ClueCustody`
+- `/Users/a1111/ai-venture-studio/apps/ventures/clue-custody/ClueCustody.dmg`
+- `/Users/a1111/ai-venture-studio/apps/ventures/clue-custody/Tests/EngineChecks`
 
-4. Outstanding failures:
+2. Compile command:
 
-- Required workspace inspection and root listing could not run.
-- Required `macos-app-design` guidance could not be read.
-- Hermes could not be briefed or invoked.
-- No source, app bundle, binary, or DMG was created.
-- Compile, mount, launch, quit, persistence, engine tests, accessibility, and UI behavior remain unverified.
-- Root listing verification failed with `timed out negotiating with the code-mode host`.</pre></section>
+`swiftc -O -target arm64-apple-macosx12.0 -framework AppKit -framework SpriteKit Sources/Model.swift Sources/Engine.swift Sources/Persistence.swift Sources/App.swift Sources/main.swift -o ClueCustody`
+
+Output: no output. Exit code: `0`.
+
+Test harness compilation also completed with no output and exit code `0`.
+
+3. DMG:
+
+`/Users/a1111/ai-venture-studio/apps/ventures/clue-custody/ClueCustody.dmg`
+
+`hdiutil create` succeeded. `hdiutil verify` reported the checksum is valid. Read-only mounting succeeded, and the mounted bundle contained `Info.plist` plus the 438408-byte executable. Detach succeeded.
+
+Final root listing:
+
+`CHANGELOG.md`, `ClueCustody`, `ClueCustody.app`, `ClueCustody.dmg`, `README.md`, `RESEARCH_SOURCES.md`, `Sour</pre></section>
   <section><h2 class="section-title">Verification</h2><pre class="note">FAIL
 
-1. **Root DMG exists.** `venture_workspace_list {}` returned:
+1. **Root DMG present.** `venture_workspace_list {}` returned:
+   ```text
+   CHANGELOG.md, ClueCustody, ClueCustody.app, ClueCustody.dmg,
+   README.md, RESEARCH_SOURCES.md, Sources, Tests, docs,
+   package, promo, verification-mount
    ```
-   ClueCustody
-   ClueCustody.app
-   ClueCustody.dmg
-   RESEARCH_SOURCES.md
-   Sources
-   Tests
-   docs
-   package
-   ```
-   `hdiutil verify ClueCustody.dmg` exited 0:
-   ```
+   `hdiutil verify ClueCustody.dmg` exited **0**:
+   ```text
    hdiutil: verify: checksum of &quot;ClueCustody.dmg&quot; is VALID
    ```
 
 2. **Sources compile.** Ran:
+   ```text
+   swiftc -O -target arm64-apple-macosx12.0 -framework AppKit -framework SpriteKit Sources/Model.swift Sources/Engine.swift Sources/Persistence.swift Sources/App.swift Sources/main.swift -o verification-mount/ClueCustody-verify
    ```
-   swiftc -O -target arm64-apple-macosx12.0 -framework AppKit -framework SpriteKit Sources/Model.swift Sources/Engine.swift Sources/Persistence.swift Sources/App.swift Sources/main.swift -o Tests/Artifacts/bin/VerifyClueCustody
-   ```
-   Exit **0**, **no output**. Engine and persistence test executables also compiled silently; they were **not executed**.
+   Exit **0**; compiler output: **no output**. This establishes compilation, not runtime compatibility.
 
-3. **Bundle exists, including inside DMG.** Workspace listings returned:
+3. **Bundle and installer contents present.**
+   `venture_workspace_list ClueCustody.app/Contents` returned:
+   ```text
+   Info.plist, MacOS, Resources
    ```
-   ClueCustody.app/Contents: Info.plist, MacOS
-   ClueCustody.app/Contents/MacOS: ClueCustody
+   Listing `ClueCustody.app/Contents/MacOS` returned:
+   ```text
+   ClueCustody
    ```
-   Ran:
-   ```
-   hdiutil attach -readonly -nobrowse -mountpoint Tests/Artifacts/VerifyMount ClueCustody.dmg
-   ```
-   Exit **0**. Mounted listings confirmed:
-   ```
-   ClueCustody.app
-   ClueCustody.app/Contents: Info.plist, MacOS
-   ClueCustody.app/Contents/MacOS: ClueCustody
-   ```
-   `hdiutil detach Tes</pre></section>
+   `hdiutil attach -readonly -nobrowse -mountpoint verification-mount/dmg ClueCustody.dmg` exited **0**. Mounted-content `ls -l` returned:
+   ```text
+   -rw-r--r--  1 a1111  staff     867 Dec  2 11:08</pre></section>
   <section><h2 class="section-title">Independent review</h2><pre class="note">{
   &quot;decision&quot;: &quot;PASS&quot;,
-  &quot;scope_id&quot;: &quot;clue-custody/2f1d8807c7ee39c1&quot;,
+  &quot;scope&quot;: &quot;Delivered implementation preserves the approved family mystery-construction thesis and substantive innocent-history → clue revision → unique-culprit loop.&quot;,
   &quot;verification&quot;: {
-    &quot;packaging&quot;: &quot;DMG PRESENT. Independent venture_workspace_list root output included ClueCustody.app and ClueCustody.dmg.&quot;,
-    &quot;integrity&quot;: &quot;hdiutil verify exited 0: checksum VALID. Read-only mount succeeded; mounted listings confirmed ClueCustody.app/Contents/Info.plist and MacOS/ClueCustody. Detach exited 0.&quot;,
-    &quot;compilation&quot;: &quot;All five application sources compiled for arm64 macOS 12 with AppKit/SpriteKit: exit 0, no diagnostics. Engine and persistence test executables also compiled successfully. An initial engine compilation omitted Persistence.swift; including that required dependency resolved it.&quot;,
-    &quot;depth&quot;: &quot;SUBSTANTIVE: graphical case authoring, three scenarios, exhaustive search, counterexample timelines, clue revision, challenges, two-person mode, undo/redo and persistent library.&quot;
-  },
-  &quot;repair_review&quot;: {
-    &quot;termination&quot;: &quot;Sources/App.swift now suppresses ordinary save-error sheets during deferred termination and routes its decision through one guarded reply. The previous conflicting-dialog defect is repaired on inspection.&quot;,
-    &quot;wrappers&quot;: &quot;Verification wrappers now ret</pre></section>
+    &quot;packaging&quot;: &quot;DMG PRESENT: independent venture_workspace_list returned ClueCustody.dmg.&quot;,
+    &quot;integrity&quot;: &quot;Fresh hdiutil verify exited 0 with checksum VALID. Read-only attach succeeded; mounted bundle contained Info.plist and a 456424-byte executable. Detach exited 0.&quot;,
+    &quot;build&quot;: &quot;docs/DEBUG-QUIT-2026-12-02.md records successful swiftc arm64 macOS 12 compilation and packaging from current sources. Compilation was not freshly repeated.&quot;,
+    &quot;depth&quot;: &quot;SUBSTANTIVE: exhaustive finite search, independently checked witness logic, guided clue repair, editable cases, undo/redo and local persistence.&quot;,
+    &quot;repair&quot;: &quot;Source inspection confirms deferred Quit commits pending fields, freezes mutations before its save/flush barrier, rejects stale search completions and restores editing on cancelled termination. Regression coverage exists; execution is not claimed.&quot;,
+    &quot;quit&quot;: &quot;Regular activation, no LSUIElement, and a valid Cmd-Q menu action reaching NSApplication.terminate.</pre></section>
   <section><h2 class="section-title">What the studio learned</h2><pre class="note">MODIFY</pre></section>
   </main>
 <footer>Built unattended by the AI Venture Studio — an opportunity is scanned, scored,
