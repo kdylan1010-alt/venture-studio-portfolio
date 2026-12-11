@@ -19,7 +19,7 @@ human in the loop. These are the results. All free, no signup, no tracking.
 
 | App | What it does | Get it |
 |---|---|---|
-| **[WarpRescue](https://kdylan1010-alt.github.io/venture-studio-portfolio/v/warp-rescue.html)** | Warp Rescue helps beginner rigid-heddle weavers who notice a threading error after starting a… | [⬇ Download](https://github.com/kdylan1010-alt/venture-studio-portfolio/releases/download/warp-rescue/WarpRescue.dmg) <br><sub>1655 KB · built in 1h 50m</sub> |
+| **[WarpRescue](https://kdylan1010-alt.github.io/venture-studio-portfolio/v/warp-rescue.html)** | Warp Rescue: Beginner rigid-heddle weavers who discover one wrongly threaded warp after weaving… | [⬇ Download](https://github.com/kdylan1010-alt/venture-studio-portfolio/releases/download/warp-rescue/WarpRescue.dmg) <br><sub>1801 KB · built in 8h 59m over 3 runs</sub> |
 | **[ClueCustody](https://kdylan1010-alt.github.io/venture-studio-portfolio/v/clue-custody.html)** | Clue Custody: Your child constructs a tiny mystery. Every proposed clue lets a rival suspect… | [⬇ Download](https://github.com/kdylan1010-alt/venture-studio-portfolio/releases/download/clue-custody/ClueCustody.dmg) <br><sub>1715 KB · built in 22h 48m over 6 runs</sub> |
 | **[ClauseReturn](https://kdylan1010-alt.github.io/venture-studio-portfolio/v/clause-return.html)** | Clause Return: Interrupt a queued spoken message to correct one detail. Its remaining dependent… | [⬇ Download](https://github.com/kdylan1010-alt/venture-studio-portfolio/releases/download/clause-return/ClauseReturn.dmg) <br><sub>1818 KB · built in 19h 41m over 7 runs</sub> |
 | **[SharedReach](https://kdylan1010-alt.github.io/venture-studio-portfolio/v/shared-reach.html)** | Shared Reach: Two people separately trace comfortable seated reaches; the Mac invents… | [⬇ Download](https://github.com/kdylan1010-alt/venture-studio-portfolio/releases/download/shared-reach/SharedReach.dmg) <br><sub>1811 KB · built in 15h 00m over 7 runs</sub> |
@@ -73,7 +73,7 @@ human in the loop. These are the results. All free, no signup, no tracking.
 | **[ReceiptSentinel](https://kdylan1010-alt.github.io/venture-studio-portfolio/v/receipt-sentinel.html)** | Receipt Sentinel: a native macOS app for freelancers, contractors, and very small businesses… | [⬇ Download](https://github.com/kdylan1010-alt/venture-studio-portfolio/releases/download/receipt-sentinel/ReceiptSentinel.dmg) <br><sub>322 KB · built in 36m</sub> |
 | **[DepositPacket](https://kdylan1010-alt.github.io/venture-studio-portfolio/v/tenant-deposit-dispute-packet.html)** | A local macOS app for renters moving out that turns move-in photos, receipts, inspection notes,… | [⬇ Download](https://github.com/kdylan1010-alt/venture-studio-portfolio/releases/download/tenant-deposit-dispute-packet/DepositPacket.dmg) <br><sub>299 KB · built in 43m</sub> |
 
-<sub>53 apps · 43.8 MB total · macOS 12+</sub>
+<sub>53 apps · 43.9 MB total · macOS 12+</sub>
 
 ---
 
@@ -107,7 +107,7 @@ Each run ends by writing down what the build actually taught it — the surprise
 the thing that did not work, or the rule worth carrying into tomorrow. This is
 the running log, newest first.
 
-- **2026-12-09** — MODIFY <sub>(WarpRescue)</sub>
+- **2026-12-11** — MODIFY <sub>(WarpRescue)</sub>
 - **2026-12-06** — MODIFY <sub>(ClueCustody)</sub>
 - **2026-11-30** — MODIFY <sub>(ClauseReturn)</sub>
 - **2026-11-20** — MODIFY <sub>(SharedReach)</sub>
